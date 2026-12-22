@@ -1,14 +1,7 @@
-<h1 align="center">🐑 Kintone 紐づかないルックアッププラグイン 🐑</h1>
+# 関連付けないルックアッププラグイン
 
-<p align="left">
- <img src="https://data.jsdelivr.com/v1/package/gh/local-bias/kintone-plugin-unrelated-lookup/badge" />
- <a href="https://twitter.com/lbribbit"><img src="https://img.shields.io/twitter/follow/lbribbit?logo=twitter&style=flat-square" align="right" alt="Twitter Follow" /></a>
- <a href= "https://github.com/prettier/prettier"><img alt="code style: prettier" src="https://img.shields.io/badge/code%20style-prettier-orange?style=flat-square"></a>
-<a href="#license"><img src="https://img.shields.io/github/license/local-bias/kintone-plugin-unrelated-lookup?style=flat-square"></a>
-</p>
+> [!IMPORTANT]
+> このリポジトリは [ribbit-kintone-plugins](https://github.com/local-bias/ribbit-kintone-plugins) に統合され、アーカイブされました。
+> 今後は [apps/unrelated-lookup](https://github.com/local-bias/ribbit-kintone-plugins/tree/main/apps/unrelated-lookup) をご利用ください。
 
-一括更新や一括取込の障害となってしまうことのある、ルックアップの関連付け機能のみを取り除いたルックアップを実装するプラグインです。文字列１行フィールドを使用します。
-
-[詳細はこちら](https://ribbit.konomi.app/blog/kintone-plugin-unrelated-lookup/)
-
-[ホームページ](https://ribbit.konomi.app)
+ルックアップフィールドの代わりに文字列（1行）フィールドを使用し、関連付けによる一括更新・取込の制約を避けてアプリ間のデータ連携を実現するプラグインです。
